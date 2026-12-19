@@ -1,0 +1,12 @@
+# Keil build output
+*.o
+*.crf
+*.d
+*.axf
+*.lst
+*.lnp
+*.map
+*.htm
+*.dep
+*.bak
+*.kasan
